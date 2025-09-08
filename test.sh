@@ -25,21 +25,21 @@ fi
 # Test 3: Source the functions and test if they exist
 source "$HOME/.github_functions.sh"
 
-if command -v newrepo &> /dev/null; then
+if type newrepo &> /dev/null; then
     echo "✅ newrepo function is available"
 else
     echo "❌ newrepo function is not available"
     exit 1
 fi
 
-if command -v newpublic &> /dev/null; then
+if type newpublic &> /dev/null; then
     echo "✅ newpublic function is available"
 else
     echo "❌ newpublic function is not available"
     exit 1
 fi
 
-if command -v repo-visibility &> /dev/null; then
+if type repo-visibility &> /dev/null; then
     echo "✅ repo-visibility function is available"
 else
     echo "❌ repo-visibility function is not available"
